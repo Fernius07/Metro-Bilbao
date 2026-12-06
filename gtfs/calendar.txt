@@ -1,7 +1,7 @@
 service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
-sempascnavinvl_26.pex,1,0,0,0,0,0,0,20261205,20270105
-fut1200hobranegvia2_festinvl_26.pex,0,1,0,0,0,0,0,20261205,20270105
-obranegvia2_invl_26.pex,0,0,1,1,0,0,0,20261205,20270105
-obranegvia2_invvlargo_26.pex,0,0,0,0,1,0,0,20261205,20270105
-invs_26.pex,0,0,0,0,0,1,0,20261205,20270105
-invd_26.pex,0,0,0,0,0,0,1,20261205,20270105
+sempascnavinvl_26.pex,1,0,0,0,0,0,0,20261206,20270106
+fut1200hobranegvia2_festinvl_26.pex,0,1,0,0,0,0,0,20261206,20270106
+obranegvia2_invl_26.pex,0,0,1,1,0,0,0,20261206,20270106
+obranegvia2_invvlargo_26.pex,0,0,0,0,1,0,0,20261206,20270106
+invs_26.pex,0,0,0,0,0,1,0,20261206,20270106
+invd_26.pex,0,0,0,0,0,0,1,20261206,20270106

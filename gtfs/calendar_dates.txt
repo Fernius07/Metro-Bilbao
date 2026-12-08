@@ -3,8 +3,6 @@ fut1200hobranegvia2_festinvl_26.pex,20261229,2
 sempascnavinvl_26.pex,20261229,1
 obranegvia2_invvlargo_26.pex,20261218,2
 invvlargo_26.pex,20261218,1
-sempascnavinvl_26.pex,20261207,2
-obranegvia2_invv_26.pex,20261207,1
 obranegvia2_invvlargo_26.pex,20270101,2
 annonuevoinvcorto_26.pex,20270101,1
 sempascnavinvl_26.pex,20261221,2
@@ -23,6 +21,8 @@ invs_26.pex,20261212,2
 obranegvia2_invspostvlargo_26.pex,20261212,1
 obranegvia2_invl_26.pex,20261230,2
 sempascnavinvl_26.pex,20261230,1
+obranegvia2_invvlargo_26.pex,20270108,2
+invv_26.pex,20270108,1
 fut1200hobranegvia2_festinvl_26.pex,20261215,2
 obranegvia2_invl_26.pex,20261215,1
 fut1200hobranegvia2_festinvl_26.pex,20270105,2

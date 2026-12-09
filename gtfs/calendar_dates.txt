@@ -1,5 +1,5 @@
 service_id,date,exception_type
-fut1200hobranegvia2_festinvl_26.pex,20261229,2
+obranegvia2_invl_26.pex,20261229,2
 sempascnavinvl_26.pex,20261229,1
 obranegvia2_invvlargo_26.pex,20261218,2
 invvlargo_26.pex,20261218,1
@@ -13,7 +13,7 @@ obranegvia2_invl_26.pex,20261224,2
 nocbuviinvl_26.pex,20261224,1
 invs_26.pex,20261219,2
 invspostvlargo_26.pex,20261219,1
-fut1200hobranegvia2_festinvl_26.pex,20261222,2
+obranegvia2_invl_26.pex,20261222,2
 invl_26.pex,20261222,1
 obranegvia2_invl_26.pex,20270106,2
 festinvl_26.pex,20270106,1
@@ -23,9 +23,7 @@ obranegvia2_invl_26.pex,20261230,2
 sempascnavinvl_26.pex,20261230,1
 obranegvia2_invvlargo_26.pex,20270108,2
 invv_26.pex,20270108,1
-fut1200hobranegvia2_festinvl_26.pex,20261215,2
-obranegvia2_invl_26.pex,20261215,1
-fut1200hobranegvia2_festinvl_26.pex,20270105,2
+obranegvia2_invl_26.pex,20270105,2
 sempascnavinvv_26.pex,20270105,1
 obranegvia2_invl_26.pex,20261231,2
 nocbuvisempascnavinvl_26.pex,20261231,1

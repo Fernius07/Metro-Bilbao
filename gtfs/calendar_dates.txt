@@ -19,6 +19,8 @@ obranegvia2_invl_26.pex,20270106,2
 festinvl_26.pex,20270106,1
 invs_26.pex,20261212,2
 obranegvia2_invspostvlargo_26.pex,20261212,1
+invd_26.pex,20261220,2
+becun1tedfestival_invd_26.pex,20261220,1
 obranegvia2_invl_26.pex,20261230,2
 sempascnavinvl_26.pex,20261230,1
 obranegvia2_invvlargo_26.pex,20270108,2

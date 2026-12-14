@@ -27,8 +27,6 @@ invl_26.pex,20270105,2
 sempascnavinvv_26.pex,20270105,1
 obranegvia2_invl_26.pex,20261231,2
 nocbuvisempascnavinvl_26.pex,20261231,1
-invd_26.pex,20261213,2
-obranegvia2_invd_26.pex,20261213,1
 sempascnavinvl_26.pex,20261214,2
 obranegvia2_invl_26.pex,20261214,1
 invvlargo_26.pex,20261225,2

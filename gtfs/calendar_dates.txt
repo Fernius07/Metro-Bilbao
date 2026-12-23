@@ -1,12 +1,14 @@
 service_id,date,exception_type
 sempascnavinvl_26.pex,20270111,2
 invl_26.pex,20270111,1
-invl_26.pex,20261229,2
-sempascnavinvl_26.pex,20261229,1
+sempascnavinvl_26.pex,20270112,2
+invl_26.pex,20270112,1
 invl_27.pex,20261223,2
 for3utsbsrsin_invl_26.pex,20261223,1
 invv_27.pex,20270101,2
 annonuevoinvcorto_26.pex,20270101,1
+invs_26.pex,20270123,2
+invs_27.pex,20270123,1
 invl_27.pex,20261224,2
 nocbuviinvl_26.pex,20261224,1
 sempascnavinvl_26.pex,20270118,2
@@ -15,7 +17,7 @@ invl_27.pex,20270106,2
 festinvl_26.pex,20270106,1
 invs_26.pex,20270116,2
 invs_27.pex,20270116,1
-invl_26.pex,20270119,2
+sempascnavinvl_26.pex,20270119,2
 invl_27.pex,20270119,1
 invl_27.pex,20261230,2
 sempascnavinvl_26.pex,20261230,1
@@ -23,7 +25,7 @@ invv_27.pex,20270108,2
 invv_26.pex,20270108,1
 invd_26.pex,20270117,2
 invd_27.pex,20270117,1
-invl_26.pex,20270105,2
+sempascnavinvl_26.pex,20270105,2
 sempascnavinvv_26.pex,20270105,1
 invl_27.pex,20261231,2
 nocbuvisempascnavinvl_26.pex,20261231,1

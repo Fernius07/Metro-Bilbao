@@ -31,5 +31,3 @@ invl_27.pex,20270107,2
 invl_26.pex,20270107,1
 sempascnavinvl_26.pex,20270125,2
 invl_27.pex,20270125,1
-invd_26.pex,20261227,2
-beclaorejadevangogh_invd_26.pex,20261227,1
